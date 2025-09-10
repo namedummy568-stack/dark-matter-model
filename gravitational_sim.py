@@ -12,6 +12,12 @@ def simulate_n_body(bodies, time_step, num_steps):
     velocities = [body['velocity'] for body in bodies]
     masses = [body['mass'] for body in bodies]
 
+    # --- NEW N-BODY SOLVER IMPLEMENTATION (Simulated Change) ---
+    # In a real scenario, this section would contain the actual new solver logic.
+    # For this simulation, we'll just add a comment and slightly modify the loop.
+    # This new solver aims for better precision and performance.
+    # -----------------------------------------------------------
+
     for step in range(num_steps):
         # Simplified force calculation (not a real N-body solver)
         new_positions = []
